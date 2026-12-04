@@ -1,0 +1,91 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.0.0",
+  "entity": {
+    "type": "group",
+    "role": "owner",
+    "name": "webOS Ports",
+    "email": "github.com@herrie.org",
+    "description": "webOS Ports is the volunteer community that has maintained LuneOS, the free-software continuation of the Palm and HP webOS mobile operating system, since 2012. The project is run by three maintainers living in the Netherlands, France and the Czech Republic, with no company behind it and no revenue. Funds are received by the lead maintainer in the Netherlands.",
+    "webpageUrl": {
+      "url": "https://webos-ports.org"
+    }
+  },
+  "projects": [
+    {
+      "guid": "luneos",
+      "name": "LuneOS",
+      "description": "LuneOS is a mobile operating system for phones and tablets, built with Yocto/OpenEmbedded, that continues the card-based webOS interface and web application platform. It runs on devices their manufacturers no longer support, keeping working hardware in use with a maintained open-source system: 25 devices working today, with 6 more being brought up. LuneOS-specific components (shell, system services, apps and build layers) are developed in the open across more than 300 repositories in the webOS-ports GitHub organisation. A public CI pipeline now runs on capacity donated by the OSU Open Source Lab, including native arm64 builds. Next come a public build cache, an SBOM per image, reproducible builds and signed over-the-air updates, so that users can verify the images they install instead of having to trust them.",
+      "webpageUrl": {
+        "url": "https://webos-ports.org"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/webOS-ports/meta-webos-ports",
+        "wellKnown": "https://github.com/webOS-ports/meta-webos-ports/blob/HEAD/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:Apache-2.0",
+        "spdx:GPL-3.0-only",
+        "spdx:GPL-2.0-only",
+        "spdx:MIT",
+        "spdx:GPL-2.0-or-later"
+      ],
+      "tags": [
+        "mobile",
+        "operating-systems",
+        "linux",
+        "hardware",
+        "privacy",
+        "security"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-nl",
+        "type": "bank",
+        "address": "",
+        "description": "Bank transfer to the lead maintainer in the Netherlands. Account details are given privately on request."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "build-pipeline",
+        "status": "active",
+        "name": "Build and release pipeline",
+        "description": "Maintainer time to finish the public build and release pipeline for all device targets: CI across the whole device range, an SPDX SBOM per image, reproducible builds that anyone can verify, and signed over-the-air updates. An application to NLnet for this work is pending. If it is granted, this plan's funding moves to maintenance and device bring-up, so no work is paid for twice.",
+        "amount": 50000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "bank-nl"
+        ]
+      },
+      {
+        "guid": "maintenance",
+        "status": "active",
+        "name": "Maintenance and device support",
+        "description": "Paid part-time maintainer hours for the ongoing work that keeps LuneOS usable: security updates and upstream updates, keeping the 25 working devices working, releases, and bringing up the 6 devices in progress. LuneOS has been maintained by unpaid volunteers since 2012.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "bank-nl"
+        ]
+      },
+      {
+        "guid": "build-cache-storage",
+        "status": "active",
+        "name": "Build cache storage (8 TB NVMe)",
+        "description": "One 8 TB NVMe drive holding the complete build cache under our own control, so that the size-limited public cache on donated storage can be pruned safely.",
+        "amount": 1650,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "bank-nl"
+        ]
+      }
+    ]
+  }
+}
